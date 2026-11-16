@@ -10,6 +10,7 @@
 <!-- @import "[TOC]" {cmd="toc" depthFrom=2 depthTo=2} -->
 <!-- code_chunk_output -->
 
+- [17 November 2026](#17-november-2026)
 - [2 November 2026](#2-november-2026)
 - [13 Oktober 2026](#13-oktober-2026)
 - [29 September 2026](#29-september-2026)
@@ -27,6 +28,41 @@
 
 </blockquote>
 
+---
+
+## 17 November 2026
+
+|           | Sistem  | Situs web |
+| --------- |:-------:|:---------:|
+| **Versi** |`5c05077`|`fc610db`  |
+
+### Perubahan
+
+**Peningkatan fitur:**
+1. Di laporan, alat penyesuaian sekarang bisa dibuka-tutup
+2. Di laporan ringkas, penyesuaian untuk sumbu kategori ditampilkan hanya saat dibutuhkan
+3. Di laporan ringkas, terdapat tautan untuk melihat gambaran umum per kategori dari satu kriteria, serta untuk kembali ke tampilan awal
+4. Memungkinkan pengguna melakukan klik tengah atau memilih dari menu klik kanan untuk membuka tautan di tab baru pada halaman-halaman berikut:
+   1. Entri dan pengurusan kode penukaran, pada pilihan penyalur
+   2. Hapus data dan kelola penyimpanan, pada pilihan jenis data
+   3. Kelola tempat, pada pilihan negara
+
+5. Di pengurusan kode penukaran dan pengurusan kode pintu, waktu diperbarui terakhir dipindah ke bagian atas halaman seperti di laporan
+6. [Situs web] Di footer, tautan untuk "Masuk sebagai mitra" telah diarahkan ke server baru
+
+**Perbaikan bug:**
+1. Di header, menu tautan dan akun tidak tampil saat diklik
+2. [Situs web] Di halaman penjualan, database tidak bisa diakses jika dibuka melalui domain utama tanpa subdomain
+
+_Tidak ada halaman baru di rilis ini._
+
+### Tangkapan layar
+
+- _Peningkatan fitur #1, #2, dan #3_
+  <br>![gambar](aset/image-80.png)
+- _Peningkatan fitur #5_
+  <br>![gambar](aset/image-81.png)
+  
 ---
 
 ## 2 November 2026
