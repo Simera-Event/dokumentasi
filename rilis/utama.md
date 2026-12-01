@@ -10,6 +10,7 @@
 <!-- @import "[TOC]" {cmd="toc" depthFrom=2 depthTo=2} -->
 <!-- code_chunk_output -->
 
+- [1 Desember 2026](#1-desember-2026)
 - [17 November 2026](#17-november-2026)
 - [2 November 2026](#2-november-2026)
 - [13 Oktober 2026](#13-oktober-2026)
@@ -28,6 +29,41 @@
 
 </blockquote>
 
+---
+
+## 1 Desember 2026
+
+|           | Sistem  | Situs web |
+| --------- |:-------:|:---------:|
+| **Versi** |`b22f7c9`|`6cb10d6`  |
+
+### Perubahan
+
+**Halaman baru:**
+1. Halaman pangkalan data sistem: menampilkan versi, waktu menyala, jumlah sambungan, kueri aktif, dan ukuran penyimpanan.
+
+**Peningkatan fitur:**
+1. Di laporan ringkas, kriteria yang dibuka dari 'Selengkapnya...' akan dipertahankan ketika memuat ulang halaman
+2. Di laporan ringkas, masing-masing kategori sekarang dapat ditampilkan atau disembunyikan
+3. Di tukar kode penukaran, saluran kabar untuk pantauan tukar yang dipilih akan dipertahankan ketika pindah halaman untuk tambah lampiran atau hubungkan dengan kode pintu
+4. Di pantauan tukar kode penukaran, kode penukaran yang telah ditambah lampiran atau dihubungkan dengan kode pintu akan dihapus dari daftar. Sebaliknya, jika dalam 2 menit masih belum terhapus, kode penukaran tersebut akan ditampilkan dengan warna yang berbeda.
+5. Kelola penyimpanan dipindahkan ke bagian 'Sistem', bersama dengan halaman pangkalan data sistem yang baru
+6. Perbaikan penanganan koneksi ke database, dan penambahan coba ulang otomatis
+7. [Situs web] Di hubungi kami, kontak telepon diganti
+
+**Perbaikan bug:**
+1. Di laporan penukaran dan pintu, grafik tidak bisa ditampilkan jika nama kategori mengandung simbol tertentu (seperti ' dan /)
+2. Di temukan kode penukaran, dan pengurusan penukaran dan pintu, pencarian kode mungkin menampilkan hasil yang kurang dari yang seharusnya jika kode mengandung simbol tertentu (seperti +)
+3. Di temukan kode penukaran, dan pengurusan penukaran dan pintu, pencarian nama mungkin menampilkan hasil yang lebih dari yang seharusnya jika kata kunci mengandung simbol tertentu (seperti %) dan panjangnya kurang dari 5 karakter
+4. Terjemahan mungkin terputus jika teks tujuan mengandung simbol tertentu (seperti =)
+
+### Tangkapan layar
+
+- _Halaman baru #1 dan Peningkatan fitur #5_
+  <br>![gambar](aset/image-82.png)
+- _Halaman baru #1 dan Peningkatan fitur #3_
+  <br>![gambar](aset/image-83.png)
+  
 ---
 
 ## 17 November 2026
