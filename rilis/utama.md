@@ -35,7 +35,7 @@
 
 |           | Sistem  | Situs web |
 | --------- |:-------:|:---------:|
-| **Versi** |`b22f7c9`|`6cb10d6`  |
+| **Versi** |`92fbf95`|`6cb10d6`  |
 
 ### Perubahan
 
@@ -63,7 +63,7 @@
   <br>![gambar](aset/image-82.png)
 - _Halaman baru #1 dan Peningkatan fitur #3_
   <br>![gambar](aset/image-83.png)
-  
+
 ---
 
 ## 17 November 2026
@@ -98,7 +98,7 @@ _Tidak ada halaman baru di rilis ini._
   <br>![gambar](aset/image-80.png)
 - _Peningkatan fitur #5_
   <br>![gambar](aset/image-81.png)
-  
+
 ---
 
 ## 2 November 2026
@@ -135,7 +135,7 @@ _Tidak ada halaman baru di rilis ini._
   <br>![gambar](aset/image-78.png)
 - _Peningkatan fitur #4_
   <br>![gambar](aset/image-79.png)
-  
+
 ---
 
 ## 13 Oktober 2026
