@@ -10,6 +10,7 @@
 <!-- @import "[TOC]" {cmd="toc" depthFrom=2 depthTo=2} -->
 <!-- code_chunk_output -->
 
+- [16 Desember 2026](#16-desember-2026)
 - [1 Desember 2026](#1-desember-2026)
 - [17 November 2026](#17-november-2026)
 - [2 November 2026](#2-november-2026)
@@ -31,6 +32,39 @@
 
 ---
 
+## 16 Desember 2026
+
+|           | Sistem  | Situs web |
+| --------- |:-------:|:---------:|
+| **Versi** |`a26440d`|`6cb10d6`  |
+
+### Perubahan
+
+**Peningkatan fitur:**
+1. Rewrite laporan ringkas, dari model pre-rendered menjadi berbasis API agar bisa dimodifikasi di frontend, termasuk peningkatan sbb:
+   1. Di sesuaikan tampilan kategori, fungsi "Temukan" ditambahkan jika ada lebih dari 16 kategori
+   2. Di tabel "Gambaran umum setiap kategori", baris subtotal sekarang tersedia jika kategori sedang difilter
+   3. Penambahan konfirmasi untuk tetap menggambar tabel "Gambaran umum setiap kategori" jika ada lebih dari 64 kategori
+   4. Penambahan tombol "Perbarui" sehingga sekarang laporan dapat diperbarui tanpa harus memuat ulang halaman
+   5. Penambahan kotak centang "Perbarui otomatis" sehingga data yang ditampilkan selalu yang terbaru tanpa perlu mengeklik tombol "Perbarui" manual
+2. Di laporan, pita untuk sesuaikan ditampilkan dengan scrollbar di tampilan seluler
+3. Di tukar kode penukaran dan pakai masuk/keluar kode pintu, kategori yang dipilih akan dipertahankan meskipun sudah berpindah halaman, misal untuk tambah lampiran atau hubungkan dengan kode pintu
+
+**Perbaikan bug:**
+1. Di laporan ringkas, jumlah pesanan selalu kosong pada "Gambaran umum" dan pada total dari "Gambaran umum setiap kategori"
+2. Saat mengakses halaman versi lama, di laporan, berpindah jenis laporan akan mengarahkan kembali ke halaman versi baru
+
+_Tidak ada halaman baru di rilis ini._
+
+### Tangkapan layar
+
+- _Peningkatan fitur #1.1 dan #1.2_
+  <br>![gambar](aset/image-84.png)
+- _Peningkatan fitur #1.4 dan #1.5_
+  <br>![gambar](aset/image-85.png)
+
+---
+
 ## 1 Desember 2026
 
 |           | Sistem  | Situs web |
@@ -45,7 +79,7 @@
 **Peningkatan fitur:**
 1. Di laporan ringkas, kriteria yang dibuka dari 'Selengkapnya...' akan dipertahankan ketika memuat ulang halaman
 2. Di laporan ringkas, masing-masing kategori sekarang dapat ditampilkan atau disembunyikan
-3. Di tukar kode penukaran, saluran kabar untuk pantauan tukar yang dipilih akan dipertahankan ketika pindah halaman untuk tambah lampiran atau hubungkan dengan kode pintu
+3. Di tukar kode penukaran, saluran kabar untuk pantauan tukar yang dipilih akan dipertahankan meskipun sudah berpindah halaman, misal untuk tambah lampiran atau hubungkan dengan kode pintu
 4. Di pantauan tukar kode penukaran, kode penukaran yang telah ditambah lampiran atau dihubungkan dengan kode pintu akan dihapus dari daftar. Sebaliknya, jika dalam 2 menit masih belum terhapus, kode penukaran tersebut akan ditampilkan dengan warna yang berbeda.
 5. Kelola penyimpanan dipindahkan ke bagian 'Sistem', bersama dengan halaman pangkalan data sistem yang baru
 6. Perbaikan penanganan koneksi ke database, dan penambahan coba ulang otomatis
