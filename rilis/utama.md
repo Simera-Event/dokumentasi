@@ -58,7 +58,7 @@ _Tidak ada halaman baru di rilis ini._
 ### Tangkapan layar
 
 - _Peningkatan fitur #2_
-  <br>![gambar](aset/image-86.png)![alt text](image.png)
+  <br>![gambar](aset/image-86.png)
 
 ---
 
