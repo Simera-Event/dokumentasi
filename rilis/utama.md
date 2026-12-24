@@ -50,7 +50,7 @@
 
 **Perbaikan bug:**
 1. Di laporan ringkas, kriteria yang dibuka dari 'Selengkapnya...' hanya dipertahankan ketika memuat ulang halaman untuk pertama kalinya saja
-2. Di sinkronisasi data, pencadangan data selalu gagal (efek peningkatan fitur #6 rilis [1 Desember 2026](#1-desember-2026))
+2. Di sinkronisasi data, kirim data ke sistem lokal selalu gagal (efek peningkatan fitur #6 rilis [1 Desember 2026](#1-desember-2026))
 3. Halaman pangkalan data sistem belum terhubung dengan peran mana pun
 
 _Tidak ada halaman baru di rilis ini._
