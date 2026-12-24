@@ -10,6 +10,7 @@
 <!-- @import "[TOC]" {cmd="toc" depthFrom=2 depthTo=2} -->
 <!-- code_chunk_output -->
 
+- [24 Desember 2026](#24-desember-2026)
 - [16 Desember 2026](#16-desember-2026)
 - [1 Desember 2026](#1-desember-2026)
 - [17 November 2026](#17-november-2026)
@@ -29,6 +30,35 @@
 <!-- /code_chunk_output -->
 
 </blockquote>
+
+---
+
+## 24 Desember 2026
+
+|           | Sistem  | Situs web |
+| --------- |:-------:|:---------:|
+| **Versi** |`0f886dc`|`6cb10d6`  |
+
+### Perubahan
+
+**Peningkatan fitur:**
+1. Di laporan ringkas, harga akan disembunyikan jika tidak ada satu pun kategori yang diatur harganya
+2. Di laporan penukaran dan pintu grafik, aktivitas terkini dapat dipilih antara 3, 5, 8, dan 12 jam
+3. Di pengurusan kode penukaran, putus-hubungkan juga akan membatalkan penjualan kode pintu
+4. Di sinkronisasi data, alokasi memori serta waktu tunggu ditingkatkan agar pencadangan dapat menanganai acara dengan kode penukaran dan kode pintu yang lebih banyak
+5. Penambahan validasi ukuran gambar dari berkas dan kamera saat menambah lampiran
+
+**Perbaikan bug:**
+1. Di laporan ringkas, kriteria yang dibuka dari 'Selengkapnya...' hanya dipertahankan ketika memuat ulang halaman untuk pertama kalinya saja
+2. Di sinkronisasi data, pencadangan data selalu gagal (efek peningkatan fitur #6 rilis [1 Desember 2026](#1-desember-2026))
+3. Halaman pangkalan data sistem belum terhubung dengan peran mana pun
+
+_Tidak ada halaman baru di rilis ini._
+
+### Tangkapan layar
+
+- _Peningkatan fitur #2_
+  <br>![gambar](aset/image-86.png)![alt text](image.png)
 
 ---
 
